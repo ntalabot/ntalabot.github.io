@@ -21,7 +21,7 @@ layout: home
             Before this, I did my Bachelor and Master degrees at EPFL, taking courses and projects related to robotics, computer vision, machine learning and deep learning.
         </p>
         <p>
-            You can check my up-to-date publication list on Google <a href="https://scholar.google.com/citations?user=f2LbcbAAAAAJ&hl=en">scholar</a>.
+            You can check my up-to-date publication list on Google <a href="https://scholar.google.com/citations?user=f2LbcbAAAAAJ&hl=en">scholar</a> and find my CV <a href="/assets/docs/cv.pdf">here</a>.
         </p>
     </div>
 </div>

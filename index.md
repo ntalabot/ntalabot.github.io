@@ -46,7 +46,7 @@ layout: home
         <b>Flow-Corrected Shape Optimization: Taming Manifold Drift in High-Dimensional 3D Models</b><br>
         <font_names>Emilien Seiler, <b>Nicolas Talabot</b>, Yingxuan You, Federico Stella, Pascal Fua<br>
         <i>NeurIPS 2026</i>
-        <a href="https://arxiv.org/abs/2608.07199">[arXiv]</a><br></font_names>
+        <a href="https://eseiler18.github.io/projects/fcso/">[Project]</a> <a href="https://arxiv.org/abs/2608.07199">[arXiv]</a> <a href="https://github.com/eseiler18/fcso">[Code]</a><br></font_names>
         </div>
     </div>
 </div>
@@ -61,7 +61,7 @@ layout: home
         <b>S2MDF: A Plug-And-Play Layer for Intersection-Free Multi-Object Signed Distance Fields</b><br>
         <font_names>Deniz S. Mercadier<sup>*</sup>, Federico Stella<sup>*</sup>, Aurel Bizeau, <b>Nicolas Talabot</b>, Pascal Fua<br>
         <i>NeurIPS 2026</i>
-        <a href="https://arxiv.org/abs/2605.29761">[arXiv]</a><br></font_names>
+        <a href="https://ilceltico.github.io/papers/2026/s2mdf/">[Project]</a> <a href="https://arxiv.org/abs/2605.29761">[arXiv]</a><br></font_names>
         </div>
     </div>
 </div>
